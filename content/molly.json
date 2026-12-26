@@ -1,0 +1,21 @@
+{
+ "name": "Molly",
+ "look": "small orange tabby kitten, many stripes, cream muzzle, pink nose",
+ "coloursFromPhoto": [
+  "#a98b7b",
+  "#c5a692",
+  "#826053",
+  "#d2b7a3",
+  "#dec7b7"
+ ],
+ "timeZone": "",
+ "favouriteFoods": [
+  "food_drumstick",
+  "food_meat",
+  "food_egg"
+ ],
+ "favouriteSpots": [],
+ "habits": [],
+ "birthday": "",
+ "quietDays": []
+}
