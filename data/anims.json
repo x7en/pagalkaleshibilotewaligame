@@ -1,0 +1,42 @@
+{
+ "anchor": "bottom-centre",
+ "anims": {
+  "sit": {
+   "asset": "molly_sit",
+   "frames": 9,
+   "fps": 4,
+   "facing": "front"
+  },
+  "halfsit": {
+   "asset": "molly_halfsit",
+   "frames": 10,
+   "fps": 6,
+   "facing": "front"
+  },
+  "idle_side": {
+   "asset": "molly_idle_side",
+   "frames": 3,
+   "fps": 3,
+   "facing": "right"
+  },
+  "walk_side": {
+   "asset": "molly_walk_side",
+   "frames": 3,
+   "fps": 6,
+   "facing": "right"
+  },
+  "sleep": {
+   "asset": "molly_sleep",
+   "frames": 3,
+   "fps": 2,
+   "facing": "front",
+   "includesBed": true
+  },
+  "yarn": {
+   "asset": "molly_yarn",
+   "frames": 4,
+   "fps": 6,
+   "facing": "front"
+  }
+ }
+}
