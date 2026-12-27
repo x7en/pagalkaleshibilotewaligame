@@ -1,0 +1,1191 @@
+{
+ "molly_sit": {
+  "file": "molly/sit.png",
+  "width": 144,
+  "height": 16,
+  "source": "FOTOPIXY, Cozy Cat",
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "frames": 9
+ },
+ "molly_halfsit": {
+  "file": "molly/halfsit.png",
+  "width": 160,
+  "height": 16,
+  "source": "FOTOPIXY, Cozy Cat",
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "frames": 10
+ },
+ "molly_idle_side": {
+  "file": "molly/idle_side.png",
+  "width": 48,
+  "height": 16,
+  "source": "FOTOPIXY, Cozy Cat",
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "frames": 3
+ },
+ "molly_walk_side": {
+  "file": "molly/walk_side.png",
+  "width": 48,
+  "height": 16,
+  "source": "FOTOPIXY, Cozy Cat",
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "frames": 3
+ },
+ "molly_sleep": {
+  "file": "molly/sleep.png",
+  "width": 96,
+  "height": 24,
+  "source": "FOTOPIXY, Cozy Cat",
+  "frameWidth": 32,
+  "frameHeight": 24,
+  "frames": 3
+ },
+ "molly_yarn": {
+  "file": "molly/yarn.png",
+  "width": 128,
+  "height": 32,
+  "source": "FOTOPIXY, Cozy Cat",
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "frames": 4
+ },
+ "DoorFrame_LeftDoor_Left": {
+  "file": "house/DoorFrame_LeftDoor_Left.png",
+  "width": 8,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "DoorFrame_LeftDoor_Right": {
+  "file": "house/DoorFrame_LeftDoor_Right.png",
+  "width": 8,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "DoorFrame_RightDoor_Left": {
+  "file": "house/DoorFrame_RightDoor_Left.png",
+  "width": 8,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "DoorFrame_RightDoor_Right": {
+  "file": "house/DoorFrame_RightDoor_Right.png",
+  "width": 8,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "Door_Front_Left": {
+  "file": "house/Door_Front_Left.png",
+  "width": 16,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "Door_Front_Right": {
+  "file": "house/Door_Front_Right.png",
+  "width": 16,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "Door_Side_Left": {
+  "file": "house/Door_Side_Left.png",
+  "width": 8,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "Door_Side_Right": {
+  "file": "house/Door_Side_Right.png",
+  "width": 8,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "ElevatorButtons_Left": {
+  "file": "house/ElevatorButtons_Left.png",
+  "width": 8,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "ElevatorButtons_Right": {
+  "file": "house/ElevatorButtons_Right.png",
+  "width": 8,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "ElevatorDoor_Left": {
+  "file": "house/ElevatorDoor_Left.png",
+  "width": 8,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "ElevatorDoor_Right": {
+  "file": "house/ElevatorDoor_Right.png",
+  "width": 8,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_Tile1": {
+  "file": "house/InnerWall_Tile1.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_Tile2": {
+  "file": "house/InnerWall_Tile2.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_Tile3": {
+  "file": "house/InnerWall_Tile3.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_Tile4": {
+  "file": "house/InnerWall_Tile4.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_Tile5": {
+  "file": "house/InnerWall_Tile5.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_Tile6": {
+  "file": "house/InnerWall_Tile6.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_Tile7_Left": {
+  "file": "house/InnerWall_Tile7_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_Tile7_Right": {
+  "file": "house/InnerWall_Tile7_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_Tile8": {
+  "file": "house/InnerWall_Tile8.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_WindowBottom_Left": {
+  "file": "house/InnerWall_WindowBottom_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_WindowBottom_Right": {
+  "file": "house/InnerWall_WindowBottom_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_WindowTop_Left": {
+  "file": "house/InnerWall_WindowTop_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "InnerWall_WindowTop_Right": {
+  "file": "house/InnerWall_WindowTop_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile10_Left": {
+  "file": "house/OuterWall_Tile10_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile10_Right": {
+  "file": "house/OuterWall_Tile10_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile11_Left": {
+  "file": "house/OuterWall_Tile11_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile11_Right": {
+  "file": "house/OuterWall_Tile11_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile12_Left": {
+  "file": "house/OuterWall_Tile12_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile12_Right": {
+  "file": "house/OuterWall_Tile12_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile13_Left": {
+  "file": "house/OuterWall_Tile13_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile13_Right": {
+  "file": "house/OuterWall_Tile13_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile14_Left": {
+  "file": "house/OuterWall_Tile14_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile14_Right": {
+  "file": "house/OuterWall_Tile14_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile15_Left": {
+  "file": "house/OuterWall_Tile15_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile15_Right": {
+  "file": "house/OuterWall_Tile15_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile16": {
+  "file": "house/OuterWall_Tile16.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile17": {
+  "file": "house/OuterWall_Tile17.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile18": {
+  "file": "house/OuterWall_Tile18.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile19": {
+  "file": "house/OuterWall_Tile19.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile1Right": {
+  "file": "house/OuterWall_Tile1Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile1_Left": {
+  "file": "house/OuterWall_Tile1_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile20_Left": {
+  "file": "house/OuterWall_Tile20_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile20_Right": {
+  "file": "house/OuterWall_Tile20_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile21": {
+  "file": "house/OuterWall_Tile21.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile22_Left": {
+  "file": "house/OuterWall_Tile22_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile22_Right": {
+  "file": "house/OuterWall_Tile22_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile2_Left": {
+  "file": "house/OuterWall_Tile2_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile2_Right": {
+  "file": "house/OuterWall_Tile2_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile3_Left": {
+  "file": "house/OuterWall_Tile3_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile3_Right": {
+  "file": "house/OuterWall_Tile3_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile4_Left": {
+  "file": "house/OuterWall_Tile4_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile4_Right": {
+  "file": "house/OuterWall_Tile4_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile5_Left": {
+  "file": "house/OuterWall_Tile5_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile5_Right": {
+  "file": "house/OuterWall_Tile5_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile6_Left": {
+  "file": "house/OuterWall_Tile6_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile6_Right": {
+  "file": "house/OuterWall_Tile6_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile7Right": {
+  "file": "house/OuterWall_Tile7Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile7_Left": {
+  "file": "house/OuterWall_Tile7_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile8Left": {
+  "file": "house/OuterWall_Tile8Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile8Right": {
+  "file": "house/OuterWall_Tile8Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile9_Left": {
+  "file": "house/OuterWall_Tile9_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_Tile9_Right": {
+  "file": "house/OuterWall_Tile9_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_WindowBottom_Left": {
+  "file": "house/OuterWall_WindowBottom_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_WindowBottom_Right": {
+  "file": "house/OuterWall_WindowBottom_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_WindowTop_Left": {
+  "file": "house/OuterWall_WindowTop_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "OuterWall_WindowTop_Right": {
+  "file": "house/OuterWall_WindowTop_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Platform_Left": {
+  "file": "house/Platform_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Platform_Middle": {
+  "file": "house/Platform_Middle.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Platform_Right": {
+  "file": "house/Platform_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Platform_Single": {
+  "file": "house/Platform_Single.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Stairs_Left": {
+  "file": "house/Stairs_Left.png",
+  "width": 16,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Stairs_Right": {
+  "file": "house/Stairs_Right.png",
+  "width": 16,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Stairs_Top_Left": {
+  "file": "house/Stairs_Top_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Stairs_Top_Right": {
+  "file": "house/Stairs_Top_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper1_Left": {
+  "file": "house/Wallpaper1_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper1_Right": {
+  "file": "house/Wallpaper1_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper1_Tile": {
+  "file": "house/Wallpaper1_Tile.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper2_Left": {
+  "file": "house/Wallpaper2_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper2_Right": {
+  "file": "house/Wallpaper2_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper2_Tile": {
+  "file": "house/Wallpaper2_Tile.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper3_Left": {
+  "file": "house/Wallpaper3_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper3_Right": {
+  "file": "house/Wallpaper3_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper3_Tile": {
+  "file": "house/Wallpaper3_Tile.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper4_Left": {
+  "file": "house/Wallpaper4_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper4_Right": {
+  "file": "house/Wallpaper4_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper4_Tile": {
+  "file": "house/Wallpaper4_Tile.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper5_Left": {
+  "file": "house/Wallpaper5_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper5_Right": {
+  "file": "house/Wallpaper5_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper5_Tile": {
+  "file": "house/Wallpaper5_Tile.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper6_Left": {
+  "file": "house/Wallpaper6_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper6_Right": {
+  "file": "house/Wallpaper6_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Wallpaper6_Tile": {
+  "file": "house/Wallpaper6_Tile.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "WindowMid_Left": {
+  "file": "house/WindowMid_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "WindowMid_Right": {
+  "file": "house/WindowMid_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Window_Front": {
+  "file": "house/Window_Front.png",
+  "width": 16,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "Ball": {
+  "file": "house/Ball.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "BarthTub": {
+  "file": "house/BarthTub.png",
+  "width": 24,
+  "height": 32,
+  "source": "Penzilla, House Interior"
+ },
+ "Bed_Angle1": {
+  "file": "house/Bed_Angle1.png",
+  "width": 24,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "Bed_Angle2": {
+  "file": "house/Bed_Angle2.png",
+  "width": 24,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "BookShelfs_Large": {
+  "file": "house/BookShelfs_Large.png",
+  "width": 24,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "BookShelfs_Small": {
+  "file": "house/BookShelfs_Small.png",
+  "width": 16,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "Candle": {
+  "file": "house/Candle.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "CeilingLamp_Bottom": {
+  "file": "house/CeilingLamp_Bottom.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "CeilingLamp_Mid": {
+  "file": "house/CeilingLamp_Mid.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "CeilingLamp_Top": {
+  "file": "house/CeilingLamp_Top.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Chair": {
+  "file": "house/Chair.png",
+  "width": 8,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "DecorTable": {
+  "file": "house/DecorTable.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Dresser": {
+  "file": "house/Dresser.png",
+  "width": 16,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "FloorLamp": {
+  "file": "house/FloorLamp.png",
+  "width": 8,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "Fridge": {
+  "file": "house/Fridge.png",
+  "width": 16,
+  "height": 24,
+  "source": "Penzilla, House Interior"
+ },
+ "Furniture_10": {
+  "file": "house/Furniture_10.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Item": {
+  "file": "house/Item.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "KitchenCounter_Left": {
+  "file": "house/KitchenCounter_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "KitchenCounter_Mid": {
+  "file": "house/KitchenCounter_Mid.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "KitchenCounter_Oven": {
+  "file": "house/KitchenCounter_Oven.png",
+  "width": 16,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "KitchenCounter_Right": {
+  "file": "house/KitchenCounter_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Mug": {
+  "file": "house/Mug.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Painting_Large": {
+  "file": "house/Painting_Large.png",
+  "width": 16,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "Painting_Small": {
+  "file": "house/Painting_Small.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Plant": {
+  "file": "house/Plant.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Pot": {
+  "file": "house/Pot.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Radio": {
+  "file": "house/Radio.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "RubberDuck": {
+  "file": "house/RubberDuck.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Shelf_Left": {
+  "file": "house/Shelf_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Shelf_Mid": {
+  "file": "house/Shelf_Mid.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Shelf_Right": {
+  "file": "house/Shelf_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Shelf_Single": {
+  "file": "house/Shelf_Single.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Sink": {
+  "file": "house/Sink.png",
+  "width": 8,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "Sofa": {
+  "file": "house/Sofa.png",
+  "width": 24,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "SoftChair": {
+  "file": "house/SoftChair.png",
+  "width": 16,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "TableLamp": {
+  "file": "house/TableLamp.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Table_Left": {
+  "file": "house/Table_Left.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Table_Mid": {
+  "file": "house/Table_Mid.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Table_Right": {
+  "file": "house/Table_Right.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Table_Single": {
+  "file": "house/Table_Single.png",
+  "width": 16,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Teapot": {
+  "file": "house/Teapot.png",
+  "width": 8,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Television": {
+  "file": "house/Television.png",
+  "width": 16,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "TelevisionTable": {
+  "file": "house/TelevisionTable.png",
+  "width": 16,
+  "height": 8,
+  "source": "Penzilla, House Interior"
+ },
+ "Toilet": {
+  "file": "house/Toilet.png",
+  "width": 16,
+  "height": 16,
+  "source": "Penzilla, House Interior"
+ },
+ "prop_cardboardbox": {
+  "file": "props/cardboardbox.png",
+  "width": 16,
+  "height": 16,
+  "source": "FOTOPIXY, Cozy Cat"
+ },
+ "prop_catbed": {
+  "file": "props/catbed.png",
+  "width": 32,
+  "height": 24,
+  "source": "FOTOPIXY, Cozy Cat"
+ },
+ "prop_emptybowl": {
+  "file": "props/emptybowl.png",
+  "width": 16,
+  "height": 16,
+  "source": "FOTOPIXY, Cozy Cat"
+ },
+ "prop_foodbowl": {
+  "file": "props/foodbowl.png",
+  "width": 16,
+  "height": 16,
+  "source": "FOTOPIXY, Cozy Cat"
+ },
+ "prop_scratchingpost": {
+  "file": "props/scratchingpost.png",
+  "width": 16,
+  "height": 24,
+  "source": "FOTOPIXY, Cozy Cat"
+ },
+ "prop_waterbowl": {
+  "file": "props/waterbowl.png",
+  "width": 16,
+  "height": 16,
+  "source": "FOTOPIXY, Cozy Cat"
+ },
+ "prop_yarnball": {
+  "file": "props/yarnball.png",
+  "width": 12,
+  "height": 12,
+  "source": "FOTOPIXY, Cozy Cat"
+ },
+ "ball": {
+  "file": "toys/ball_bounce.png",
+  "width": 48,
+  "height": 48,
+  "source": "orange sprite",
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "frames": 7
+ },
+ "food_drumstick": {
+  "file": "food/drumstick.png",
+  "width": 16,
+  "height": 16,
+  "source": "PixelFood"
+ },
+ "food_egg": {
+  "file": "food/egg.png",
+  "width": 16,
+  "height": 16,
+  "source": "PixelFood"
+ },
+ "food_roast": {
+  "file": "food/roast.png",
+  "width": 16,
+  "height": 16,
+  "source": "PixelFood"
+ },
+ "food_meat": {
+  "file": "food/meat.png",
+  "width": 16,
+  "height": 16,
+  "source": "PixelFood"
+ },
+ "fish_lake_frog": {
+  "file": "food/lake_frog.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cozy Fishing Lite, B. De Pourquery"
+ },
+ "fish_lake_koi": {
+  "file": "food/lake_koi.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cozy Fishing Lite, B. De Pourquery"
+ },
+ "fish_river_carp": {
+  "file": "food/river_carp.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cozy Fishing Lite, B. De Pourquery"
+ },
+ "fish_river_catfish": {
+  "file": "food/river_catfish.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cozy Fishing Lite, B. De Pourquery"
+ },
+ "fish_river_crayfish": {
+  "file": "food/river_crayfish.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cozy Fishing Lite, B. De Pourquery"
+ },
+ "fish_river_trout": {
+  "file": "food/river_trout.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cozy Fishing Lite, B. De Pourquery"
+ },
+ "keep_crystal": {
+  "file": "keepsakes/crystal.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cute Fantasy Icons Free"
+ },
+ "keep_thread": {
+  "file": "keepsakes/thread.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cute Fantasy Icons Free"
+ },
+ "keep_key": {
+  "file": "keepsakes/key.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cute Fantasy Icons Free"
+ },
+ "keep_bone": {
+  "file": "keepsakes/bone.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cute Fantasy Icons Free"
+ },
+ "keep_feather": {
+  "file": "keepsakes/feather.png",
+  "width": 16,
+  "height": 16,
+  "source": "Cute Fantasy Icons Free"
+ },
+ "stray_gray": {
+  "file": "strays/gray.png",
+  "width": 352,
+  "height": 1696,
+  "source": "16x16 cat free pack",
+  "frameWidth": 32,
+  "frameHeight": 32
+ },
+ "stray_white": {
+  "file": "strays/white.png",
+  "width": 352,
+  "height": 1696,
+  "source": "16x16 cat free pack",
+  "frameWidth": 32,
+  "frameHeight": 32
+ },
+ "town_tiles": {
+  "file": "town/tiles.png",
+  "width": 1024,
+  "height": 1024,
+  "source": "Dlou Saiyan, Urban City Basic",
+  "frameWidth": 32,
+  "frameHeight": 32
+ },
+ "ui_ear_button": {
+  "file": "ui/ear_button.png",
+  "width": 24,
+  "height": 28,
+  "source": "CatUIFree"
+ },
+ "ui_love_panel": {
+  "file": "ui/love_panel.png",
+  "width": 76,
+  "height": 28,
+  "source": "CatUIFree"
+ },
+ "ui_cat_face": {
+  "file": "ui/cat_face.png",
+  "width": 21,
+  "height": 17,
+  "source": "CatUIFree"
+ },
+ "ui_paw": {
+  "file": "ui/paw.png",
+  "width": 15,
+  "height": 14,
+  "source": "CatUIFree"
+ },
+ "ui_paw_pink": {
+  "file": "ui/paw_pink.png",
+  "width": 15,
+  "height": 14,
+  "source": "CatUIFree"
+ },
+ "ui_paw_brown": {
+  "file": "ui/paw_brown.png",
+  "width": 15,
+  "height": 14,
+  "source": "CatUIFree"
+ },
+ "ui_play": {
+  "file": "ui/play.png",
+  "width": 14,
+  "height": 14,
+  "source": "CatUIFree"
+ },
+ "ui_play_pressed": {
+  "file": "ui/play_pressed.png",
+  "width": 14,
+  "height": 13,
+  "source": "CatUIFree"
+ },
+ "ui_plus": {
+  "file": "ui/plus.png",
+  "width": 14,
+  "height": 14,
+  "source": "CatUIFree"
+ },
+ "ui_plus_pressed": {
+  "file": "ui/plus_pressed.png",
+  "width": 14,
+  "height": 13,
+  "source": "CatUIFree"
+ },
+ "ui_check": {
+  "file": "ui/check.png",
+  "width": 14,
+  "height": 14,
+  "source": "CatUIFree"
+ },
+ "ui_check_pressed": {
+  "file": "ui/check_pressed.png",
+  "width": 14,
+  "height": 13,
+  "source": "CatUIFree"
+ },
+ "ui_close": {
+  "file": "ui/close.png",
+  "width": 14,
+  "height": 14,
+  "source": "CatUIFree"
+ },
+ "ui_close_pressed": {
+  "file": "ui/close_pressed.png",
+  "width": 14,
+  "height": 13,
+  "source": "CatUIFree"
+ },
+ "ui_help": {
+  "file": "ui/help.png",
+  "width": 14,
+  "height": 14,
+  "source": "CatUIFree"
+ },
+ "ui_help_pressed": {
+  "file": "ui/help_pressed.png",
+  "width": 14,
+  "height": 13,
+  "source": "CatUIFree"
+ },
+ "ui_shop": {
+  "file": "ui/shop.png",
+  "width": 14,
+  "height": 14,
+  "source": "CatUIFree"
+ },
+ "ui_shop_pressed": {
+  "file": "ui/shop_pressed.png",
+  "width": 14,
+  "height": 13,
+  "source": "CatUIFree"
+ },
+ "fx_heart": {
+  "file": "fx/heart.png",
+  "width": 18,
+  "height": 16,
+  "source": "Pixelated Icons"
+ },
+ "font_body": {
+  "file": "fonts/m3x6.ttf",
+  "size": 16,
+  "source": "m3x6, Daniel Linssen"
+ },
+ "font_title": {
+  "file": "fonts/fibberish.ttf",
+  "size": 16,
+  "source": "Fibberish, Nathan Scott, CC BY 3.0"
+ }
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#3d1e36" />
+  <title>Molly — Keeper</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{background:#3d1e36;color:#ffe4c1;font-family:monospace;padding:20px;max-width:500px;margin:0 auto}
+    h1{font-size:20px;margin-bottom:16px}
+    label{display:block;margin:12px 0 4px;font-size:14px}
+    input,textarea{width:100%;background:#1a0a15;color:#ffe4c1;border:1px solid #886666;padding:8px;border-radius:4px;font-family:monospace;font-size:14px}
+    button{background:#886666;color:#fff;border:none;padding:10px 20px;border-radius:4px;cursor:pointer;margin:8px 4px 0 0;font-family:monospace}
+    button:hover{background:#aa8888}
+    #status{margin-top:16px;font-size:12px;color:#aaa}
+    .entry{background:#1a0a15;border:1px solid #886666;border-radius:4px;padding:12px;margin:12px 0}
+  </style>
+</head>
+<body>
+  <h1>🐱 Molly's Keeper</h1>
+  <p>Add photos and memories for Molly's book. Everything is encrypted in your browser before upload.</p>
+
+  <div class="entry">
+    <label>Secret words (set once):</label>
+    <input type="password" id="words" placeholder="Our secret words..." />
+    <button onclick="setWords()">Save Words</button>
+  </div>
+
+  <div class="entry">
+    <label>Caption:</label>
+    <input type="text" id="caption" placeholder="A memory..." />
+    <label>Date (optional):</label>
+    <input type="date" id="date" />
+    <label>Photo:</label>
+    <input type="file" id="photo" accept="image/*" />
+    <button onclick="addMemory()">Add Memory</button>
+  </div>
+
+  <div id="status"></div>
+
+  <script>
+    const DB_NAME = 'molly_keeper';
+    let db = null;
+
+    function openDB() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(DB_NAME, 1);
+        req.onupgradeneeded = () => { req.result.createObjectStore('keys'); };
+        req.onsuccess = () => { db = req.result; resolve(db); };
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function getKey() {
+      if (!db) await openDB();
+      return new Promise((resolve) => {
+        const tx = db.transaction('keys', 'readonly');
+        const req = tx.objectStore('keys').get('key');
+        req.onsuccess = () => resolve(req.result || null);
+      });
+    }
+
+    async function setKey(words) {
+      if (!db) await openDB();
+      const salt = crypto.getRandomValues(new Uint8Array(16));
+      const enc = new TextEncoder();
+      const keyMaterial = await crypto.subtle.importKey('raw', enc.encode(words), 'PBKDF2', false, ['deriveKey']);
+      const key = await crypto.subtle.deriveKey(
+        { name: 'PBKDF2', salt, iterations: 600000, hash: 'SHA-256' },
+        keyMaterial, { name: 'AES-GCM', length: 256 }, false, ['encrypt','decrypt']
+      );
+      const raw = await crypto.subtle.exportKey('raw', key);
+      const tx = db.transaction('keys', 'readwrite');
+      tx.objectStore('keys').put({ raw: Array.from(new Uint8Array(raw)), salt: Array.from(salt) }, 'key');
+      return new Promise(r => tx.oncomplete = r);
+    }
+
+    async function setWords() {
+      const words = document.getElementById('words').value.trim().toLowerCase();
+      if (!words) { setStatus('Enter words first.'); return; }
+      await setKey(words);
+      setStatus('Secret words saved securely.');
+    }
+
+    async function addMemory() {
+      const caption = document.getElementById('caption').value.trim();
+      const date = document.getElementById('date').value;
+      const fileInput = document.getElementById('photo');
+      if (!caption || !fileInput.files[0]) { setStatus('Caption and photo required.'); return; }
+
+      const key = await getKey();
+      if (!key) { setStatus('Set secret words first.'); return; }
+
+      // Process image
+      const img = new Image();
+      img.onload = async () => {
+        const canvas = document.createElement('canvas');
+        const maxDim = 2048;
+        let w = img.width, h = img.height;
+        if (w > maxDim || h > maxDim) { if (w > h) { h = Math.round(h * maxDim / w); w = maxDim; } else { w = Math.round(w * maxDim / h); h = maxDim; } }
+        canvas.width = w; canvas.height = h;
+        canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+        const blob = await new Promise(r => canvas.toBlob(r, 'image/jpeg', 0.85));
+        const bytes = new Uint8Array(await blob.arrayBuffer());
+
+        // Encrypt
+        const iv = crypto.getRandomValues(new Uint8Array(12));
+        const cryptoKey = await crypto.subtle.importKey('raw', new Uint8Array(key.raw), 'AES-GCM', false, ['encrypt']);
+        const encrypted = new Uint8Array(await crypto.subtle.encrypt({ name:'AES-GCM', iv }, cryptoKey, bytes));
+        const bin = new Uint8Array(12 + encrypted.length);
+        bin.set(iv, 0); bin.set(encrypted, 12);
+
+        // Download
+        const id = Date.now().toString(36) + Math.random().toString(36).slice(2,6);
+        const blobOut = new Blob([bin], { type:'application/octet-stream' });
+        const url = URL.createObjectURL(blobOut);
+        const a = document.createElement('a'); a.href = url; a.download = `${id}.bin`; a.click();
+        URL.revokeObjectURL(url);
+        setStatus(`Memory "${caption}" encrypted. Upload ${id}.bin to public/memories/.`);
+      };
+      img.src = URL.createObjectURL(fileInput.files[0]);
+    }
+
+    function setStatus(msg) { document.getElementById('status').textContent = msg; }
+  </script>
+</body>
+</html>

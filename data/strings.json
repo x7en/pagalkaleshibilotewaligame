@@ -1,0 +1,8 @@
+{
+  "title": "Molly's home",
+  "buttons": { "feed": "Feed", "play": "Play", "walk": "Walk", "book": "Book", "home": "Home" },
+  "love": "love level {n}",
+  "today": { "fed": "fed", "played": "played", "cuddled": "cuddled" },
+  "captions": { "bowl": "Molly is waiting by her bowls.", "tv": "Molly is watching TV.", "bed": "Molly is in her bed.", "asleep": "Molly is asleep.", "play": "Molly wants to play.", "eating": "Molly is eating.", "hello": "Molly came to say hello." },
+  "book": { "words": "Our secret words", "wrong": "Not quite. Try again.", "empty": "No pages yet." }
+}
