@@ -1,46 +1,16 @@
-// Molly's daily routine based on real clock
-export type RoutineSpot =
-  | 'bed'
-  | 'couch'
-  | 'tv'
-  | 'food'
-  | 'library'
-  | 'rug'
-  | 'door'
-  | 'stairs_top';
-
-export interface RoutineResult {
-  spot: RoutineSpot;
-  caption: string;
-}
-
-const SCHEDULE: Array<{ start: number; end: number; spot: RoutineSpot; caption: string }> = [
-  { start: 6, end: 9, spot: 'food', caption: 'bowl' },
-  { start: 9, end: 12, spot: 'couch', caption: 'tv' },
-  { start: 12, end: 15, spot: 'bed', caption: 'bed' },
-  { start: 15, end: 18, spot: 'rug', caption: 'play' },
-  { start: 18, end: 21, spot: 'food', caption: 'bowl' },
-  { start: 21, end: 24, spot: 'bed', caption: 'asleep' },
-  { start: 0, end: 6, spot: 'bed', caption: 'asleep' },
+export type Spot = 'bed'|'couch'|'tv'|'food'|'library'|'rug'|'door'|'stairs_top'|'kitchen'|'bathroom'|'living';
+export interface RoutineResult { spot: Spot; caption: string; room: string; }
+const S: Array<{s:number;e:number;spot:Spot;caption:string;room:string}> = [
+  {s:6,e:9,spot:'food',caption:'bowl',room:'kitchen'},
+  {s:9,e:12,spot:'tv',caption:'tv',room:'living'},
+  {s:12,e:15,spot:'bed',caption:'bed',room:'living'},
+  {s:15,e:18,spot:'rug',caption:'play',room:'living'},
+  {s:18,e:21,spot:'food',caption:'bowl',room:'kitchen'},
+  {s:21,e:24,spot:'bed',caption:'asleep',room:'living'},
+  {s:0,e:6,spot:'bed',caption:'asleep',room:'living'},
 ];
-
 export function routine(hour: number): RoutineResult {
-  for (const entry of SCHEDULE) {
-    if (entry.start < entry.end) {
-      if (hour >= entry.start && hour < entry.end) {
-        return { spot: entry.spot, caption: entry.caption };
-      }
-    } else {
-      // wraps midnight
-      if (hour >= entry.start || hour < entry.end) {
-        return { spot: entry.spot, caption: entry.caption };
-      }
-    }
-  }
-  return { spot: 'bed', caption: 'asleep' };
+  for (const r of S) { if (r.s < r.e ? (hour >= r.s && hour < r.e) : (hour >= r.s || hour < r.e)) return { spot: r.spot, caption: r.caption, room: r.room }; }
+  return { spot: 'bed', caption: 'asleep', room: 'living' };
 }
-
-export function getHour(date?: Date): number {
-  const d = date ?? new Date();
-  return d.getHours();
-}
+export function getHour(d?: Date): number { return (d ?? new Date()).getHours(); }

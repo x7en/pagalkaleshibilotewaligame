@@ -1,7 +1,7 @@
 {
   "name": "molly",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
@@ -13,6 +13,7 @@
   },
   "devDependencies": {
     "typescript": "5.6.3",
-    "vite": "6.0.11"
+    "vite": "6.0.11",
+    "vite-plugin-pwa": "0.21.1"
   }
 }

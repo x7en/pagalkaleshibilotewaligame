@@ -10,15 +10,8 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
-    "lib": ["ES2020", "DOM", "DOM.Iterable"],
-    "outDir": "dist",
-    "rootDir": ".",
-    "baseUrl": ".",
-    "paths": {
-      "@core/*": ["src/core/*"],
-      "@game/*": ["src/game/*"]
-    }
+    "lib": ["ES2020", "DOM", "DOM.Iterable"]
   },
-  "include": ["src/**/*.ts", "data/*.json", "content/*.json", "public/assets/manifest.json"],
+  "include": ["src/**/*.ts"],
   "exclude": ["node_modules", "dist"]
 }
